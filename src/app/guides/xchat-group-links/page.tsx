@@ -28,6 +28,12 @@ export default function GroupLinksGuide() {
       </section>
 
       <section className="mt-10 space-y-4 leading-relaxed">
+        <h2 className="text-2xl font-bold">Does an X group link guarantee entry?</h2>
+        <p>No. An invitation link lets someone open the group preview and request to join; the group admin must approve the request before the person is added. Admins can also turn a group invitation link off, so a link that worked before may stop accepting new requests.</p>
+        <p>These steps are controlled by the group, not by this directory. For the platform's current explanation, see the <a href="https://help.x.com/en/using-x/about-chat" target="_blank" rel="noopener noreferrer" className="text-primary underline">X Help Center guide to Chat</a>.</p>
+      </section>
+
+      <section className="mt-10 space-y-4 leading-relaxed">
         <h2 className="text-2xl font-bold">When an invitation does not open</h2>
         <p>A link that reaches a sign-in screen has not yet confirmed whether the invitation works. If you choose to sign in, use the official X app or website and then retry the original invitation. Never enter your password on this directory or on an unfamiliar page claiming to unlock a group.</p>
         <ul className="list-disc pl-5 space-y-3">
